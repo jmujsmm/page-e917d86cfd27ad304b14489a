@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "92f1e3820124e39a50236670",
+  "owner": "jmujsmm",
+  "repo": "page-e917d86cfd27ad304b14489a",
+  "title": "Pikap",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e917d86cfd27ad304b14489a",
+      "a": "Pikap",
+      "b": "2027最新官网",
+      "entity": "Pikap",
+      "brand": "Pikap",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "957d753d6fcb810992cf3a44edae53defec9247c7e8851916ff3fb2f7b07285c",
+      "content": {
+        "primary_entity": "Pikap",
+        "keyword1": "Pikap",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，在手机、电脑与路由器上配置订阅。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档导入订阅，即可开始使用。",
+          "AI_CLOSING_TITLE": "Pikap 加速器使用起点",
+          "AI_DESCRIPTION": "，Pikap 海外加速器提供基础版、旗舰版与团队版三档订阅，月付分别为 ¥15、¥35、¥85，按年付仅需 ¥150、¥350、¥850。基础版含 100GB 流量与 3 台设备，旗舰版含 300GB 流量、5 台设备、IPLC 专线与流媒体解锁，团队版含 1000GB 流量与 20 台设备，适合多人共享。选择套餐时先看设备数量与月流量需求，再按客户端文档导入订阅。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度了解 Pikap。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别 ¥150、¥350、¥850，先按流量选档。",
+          "AI_FEATURE_TITLE_1": "按套餐档位选择",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，手机、电脑与路由器按需分配。",
+          "AI_FEATURE_TITLE_2": "按设备数量选择",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付节省明显，订阅周期决定总支出，长期使用选年付更划算。",
+          "AI_FEATURE_TITLE_3": "按月付或年付订阅",
+          "AI_GUIDE_INTRO": "先选套餐，再核对设备适配要求，最后按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "三步完成使用配置",
+          "AI_HERO_INTRO": "Pikap 提供基础版、旗舰版与团队版三档海外加速订阅，覆盖不同流量与设备数量需求。基础版适合轻量使用，旗舰版带 IPLC 专线与原生流媒体解锁，团队版面向多人共享与企业路由定制。",
+          "AI_HERO_SUBTITLE": "三档套餐，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，含 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，5 台设备 IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备共享",
+          "AI_PLANS_INTRO": "基础版适合 3 台以内轻量设备，旗舰版适合需要流媒体与游戏加速的 5 台设备，团队版可供 20 台设备多人共享。三档均提供年付价格，按流量与设备数对比更直观。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与月流量选择基础版、旗舰版或团队版，参考月付与年付价格确定订阅周期。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "查看当前设备系统与客户端是否匹配，确认同时在线设备数不超过套餐上限。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_3": "按所用客户端文档导入订阅地址，完成配置后即可在对应设备上使用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Pikap 套餐选择与配置",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Pikap 套餐之间主要差别是什么？",
+          "AI_FAQ_ANSWER_1": "三档套餐在月流量、同时在线设备数与线路类型上不同。基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 线路；团队版每月 1000GB、20 台设备，适合共享场景。",
+          "AI_FAQ_QUESTION_2": "年付和月付哪个更划算？",
+          "AI_FAQ_ANSWER_2": "年付价格相当于月付约十个月的费用。基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用选年付更省，短期体验可先按月付。",
+          "AI_FAQ_QUESTION_3": "一台设备可以登录多个平台吗？",
+          "AI_FAQ_ANSWER_3": "套餐按同时在线的设备数量计算，不限制设备系统类型。同一订阅可以在 Windows、macOS、Android 或 iOS 客户端上使用，只要同时在线数不超过所选档位上限。",
+          "AI_FAQ_QUESTION_4": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "安装对应系统的客户端后，在订阅或配置页面粘贴订阅信息并保存，客户端会自动拉取节点列表。不同客户端操作入口略有差异，可参照对应配置文档。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备同时在线，并提供 VIP 节点与定制路由选项，适合小型工作室、家庭多设备共享或有固定办公网络需求的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zhuangxism.cn",
+    "host": "zhuangxism.cn"
+  },
+  "file_hashes": {
+    "index.html": "ffa705673e0f0e80e77e661404fb69b3e250ae088962974e316e9247ac59011f",
+    "sitemap.xml": "cc8cd76cab3390b4baaa96820dc708471c0f405f103fd72f62f5a5487577452b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "71621471062f3d822597857c2fe2b730b36ad3dfb30d21bc84c15b2a2b721b5c",
+    "robots.txt": "1ed3da247f949c7fcd5afd64dfb554587e95fbc15a75cbd84d3206ab00aa421a",
+    "0511a88008fc407148899fbdf3979e51.txt": "1cdcd367725be2eb987afd88e6790c9c2b55b179a394b1ddee6b3eb0d0d86692"
+  },
+  "revision": "e6b7fb7a77ebb5ede745502bb9663acce337d41ce7c7f4113ac5702f87b8aa23"
+}
